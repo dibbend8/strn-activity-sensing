@@ -1,0 +1,319 @@
+%%BLOCK fbeta
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1,horizontal sep=1.7cm},width=0.47\textwidth,height=6.0cm,
+ xmode=log,xmin=0.001,xmax=0.5,xlabel={Probe fraction $\beta$},grid=major,grid style={gray!15},
+ tick label style={font=\scriptsize},label style={font=\scriptsize},title style={font=\small}]
+\nextgroupplot[title={(a) Throughput},ylabel={Throughput (packets/frame)},ymin=30,ymax=92,
+ legend style={font=\scriptsize,at={(0.02,0.02)},anchor=south west,draw=none,fill=white,fill opacity=0.85,text opacity=1},legend cell align=left]
+\addplot[cS,only marks,mark=square*,mark size=1.6pt,error bars/.cd,y dir=both,y explicit,error bar style={line width=0.5pt},error mark options={rotate=90,mark size=1.3pt,line width=0.5pt}] coordinates {(0.001,62.86) +- (0,0.0388) (0.002,62.91) +- (0,0.0387) (0.003,62.78) +- (0,0.0383) (0.005,62.84) +- (0,0.0382) (0.0075,62.71) +- (0,0.0378) (0.01,62.74) +- (0,0.0378) (0.015,62.61) +- (0,0.0374) (0.02,62.46) +- (0,0.0371) (0.03,62.13) +- (0,0.0364) (0.04,61.78) +- (0,0.0358) (0.05,61.43) +- (0,0.0351) (0.075,60.31) +- (0,0.0329) (0.1,59.33) +- (0,0.0311) (0.15,57.25) +- (0,0.0273) (0.2,54.74) +- (0,0.0228) (0.3,49.25) +- (0,0.0137) (0.5,34.58) +- (0,0.00708)};
+\addlegendentry{$J=3$, $\lambda=36$}
+\addplot[cH,only marks,mark=triangle*,mark size=1.6pt,error bars/.cd,y dir=both,y explicit,error bar style={line width=0.5pt},error mark options={rotate=90,mark size=1.3pt,line width=0.5pt}] coordinates {(0.001,62.96) +- (0,0.0405) (0.002,63.29) +- (0,0.0398) (0.003,63.38) +- (0,0.0389) (0.005,63.68) +- (0,0.0384) (0.0075,63.85) +- (0,0.0376) (0.01,64.04) +- (0,0.0375) (0.015,64.13) +- (0,0.037) (0.02,64.11) +- (0,0.0366) (0.03,63.93) +- (0,0.0359) (0.04,63.68) +- (0,0.0352) (0.05,63.38) +- (0,0.0345) (0.075,62.34) +- (0,0.0323) (0.1,61.41) +- (0,0.0305) (0.15,59.37) +- (0,0.0265) (0.2,56.87) +- (0,0.0218) (0.3,51.32) +- (0,0.0123) (0.5,36.7) +- (0,0.00246)};
+\addlegendentry{$J=12$, $\lambda=9$}
+\addplot[cP,only marks,mark=*,mark size=1.6pt,error bars/.cd,y dir=both,y explicit,error bar style={line width=0.5pt},error mark options={rotate=90,mark size=1.3pt,line width=0.5pt}] coordinates {(0.003,64.14) +- (0,0.0512) (0.005,64.14) +- (0,0.0512) (0.0075,65.51) +- (0,0.0501) (0.01,66.78) +- (0,0.0497) (0.015,68.57) +- (0,0.0486) (0.02,69.79) +- (0,0.0477) (0.03,71.31) +- (0,0.0466) (0.04,72.2) +- (0,0.046) (0.05,72.75) +- (0,0.0455) (0.075,73.22) +- (0,0.0436) (0.1,73.18) +- (0,0.0416) (0.15,72.37) +- (0,0.0373) (0.2,70.61) +- (0,0.0324) (0.3,65.67) +- (0,0.0238) (0.5,50.77) +- (0,0.0233)};
+\addlegendentry{$J=54$, $\lambda=2$}
+\addplot[cT,only marks,mark=diamond*,mark size=1.6pt,error bars/.cd,y dir=both,y explicit,error bar style={line width=0.5pt},error mark options={rotate=90,mark size=1.3pt,line width=0.5pt}] coordinates {(0.0075,65.04) +- (0,0.069) (0.01,65.04) +- (0,0.069) (0.015,67.87) +- (0,0.0684) (0.02,69.81) +- (0,0.0673) (0.03,72.81) +- (0,0.0659) (0.04,74.93) +- (0,0.0655) (0.05,76.48) +- (0,0.0653) (0.075,78.85) +- (0,0.0652) (0.1,80.31) +- (0,0.0653) (0.15,81.57) +- (0,0.0636) (0.2,81.24) +- (0,0.0599) (0.3,78.6) +- (0,0.05) (0.5,65.09) +- (0,0.0382)};
+\addlegendentry{$J=108$, $\lambda=1$}
+\addplot[cS,thick,forget plot] coordinates {(0.001,62.86) (0.001259,62.87) (0.001585,62.89) (0.001995,62.91) (0.002511,62.76) (0.003161,62.79) (0.003979,62.81) (0.005009,62.84) (0.006305,62.87) (0.007937,62.72) (0.009991,62.74) (0.01258,62.6) (0.01583,62.62) (0.01993,62.46) (0.02509,62.3) (0.03158,61.96) (0.03975,61.79) (0.05004,61.25) (0.063,60.89) (0.0793,60.13) (0.09982,59.34) (0.1257,58.32) (0.1582,56.82) (0.1991,54.76) (0.2507,52.01) (0.3155,48.4) (0.3972,42.99) (0.5,34.61)};
+\addplot[cS,densely dashed,forget plot] coordinates {(0.001,64.6019) (0.5,64.6019)};
+\addplot[cH,thick,forget plot] coordinates {(0.001,62.96) (0.001259,63.14) (0.001585,63.14) (0.001995,63.29) (0.002511,63.25) (0.003161,63.37) (0.003979,63.47) (0.005009,63.65) (0.006305,63.86) (0.007937,63.8) (0.009991,63.98) (0.01258,63.97) (0.01583,64.09) (0.01993,64.04) (0.02509,63.98) (0.03158,63.74) (0.03975,63.64) (0.05004,63.16) (0.063,62.85) (0.0793,62.14) (0.09982,61.38) (0.1257,60.39) (0.1582,58.91) (0.1991,56.85) (0.2507,54.08) (0.3155,50.41) (0.3972,44.86) (0.5,36.69)};
+\addplot[cH,densely dashed,forget plot] coordinates {(0.001,64.5686) (0.5,64.5686)};
+\addplot[cP,thick,forget plot] coordinates {(0.001,62.27) (0.001259,62.27) (0.001585,62.27) (0.001995,62.27) (0.002511,62.08) (0.003161,64.69) (0.003979,64.69) (0.005009,64.69) (0.006305,66.59) (0.007937,67.88) (0.009991,67.88) (0.01258,68.87) (0.01583,70.58) (0.01993,71.06) (0.02509,71.93) (0.03158,72.72) (0.03975,73.34) (0.05004,73.61) (0.063,73.94) (0.0793,73.82) (0.09982,73.62) (0.1257,73.12) (0.1582,72.13) (0.1991,70.45) (0.2507,67.95) (0.3155,64.38) (0.3972,58.81) (0.5,50.38)};
+\addplot[cP,densely dashed,forget plot] coordinates {(0.001,64.3167) (0.5,64.3167)};
+\addplot[cT,thick,forget plot] coordinates {(0.001,61.44) (0.001173,61.44) (0.001375,61.44) (0.001613,61.44) (0.001892,61.44) (0.002218,61.44) (0.002602,61.2) (0.003051,61.2) (0.003578,61.2) (0.004196,61.2) (0.004921,61.2) (0.005771,66.19) (0.006768,66.19) (0.007937,65.97) (0.009308,65.97) (0.01092,69.55) (0.0128,69.35) (0.01501,69.35) (0.01761,71.86) (0.02065,73.97) (0.02422,73.79) (0.0284,75.31) (0.0333,76.53) (0.03906,77.53) (0.0458,78.2) (0.05372,79.64) (0.063,80.56) (0.07388,81.06) (0.08664,81.55) (0.1016,82.04) (0.1192,82.39) (0.1397,82.49) (0.1639,82.25) (0.1922,81.86) (0.2254,81.01) (0.2643,79.55) (0.31,77.68) (0.3635,74.77) (0.4263,70.23) (0.5,64.4)};
+\addplot[cT,densely dashed,forget plot] coordinates {(0.001,64.0608) (0.5,64.0608)};
+\nextgroupplot[title={(b) Value and cost of sensing, $J=108$},ylabel={Packets/frame},ymin=0,ymax=42,
+ legend style={font=\scriptsize,at={(0.02,0.98)},anchor=north west,draw=none,fill=white,fill opacity=0.85,text opacity=1},legend cell align=left]
+\addplot[cP,only marks,mark=*,mark size=1.6pt,error bars/.cd,y dir=both,y explicit,error bar style={line width=0.5pt},error mark options={rotate=90,mark size=1.3pt,line width=0.5pt}] coordinates {(0.0075,4.07) +- (0,0.069) (0.01,4.07) +- (0,0.069) (0.015,7.137) +- (0,0.0684) (0.02,9.321) +- (0,0.0673) (0.03,12.79) +- (0,0.0659) (0.04,15.39) +- (0,0.0655) (0.05,17.42) +- (0,0.0653) (0.075,21.22) +- (0,0.0652) (0.1,23.87) +- (0,0.0653) (0.15,27.52) +- (0,0.0636) (0.2,29.82) +- (0,0.0599) (0.3,32.19) +- (0,0.05) (0.5,30.51) +- (0,0.0382)};\addlegendentry{same-budget gain $I$, expected-success alloc.}
+\addplot[cP,only marks,mark=o,mark size=1.7pt,error bars/.cd,y dir=both,y explicit,error bar style={line width=0.5pt},error mark options={rotate=90,mark size=1.3pt,line width=0.5pt}] coordinates {(0.0075,4.041) +- (0,0.0694) (0.01,4.041) +- (0,0.0694) (0.015,7.114) +- (0,0.0687) (0.02,9.23) +- (0,0.0668) (0.03,12.58) +- (0,0.065) (0.04,15.01) +- (0,0.0642) (0.05,16.86) +- (0,0.0634) (0.075,20.13) +- (0,0.0611) (0.1,22.16) +- (0,0.06) (0.15,25.1) +- (0,0.0637) (0.2,27.61) +- (0,0.0667) (0.3,31.26) +- (0,0.0568) (0.5,26.17) +- (0,0.0596)};\addlegendentry{same-budget gain $I$, proportional alloc.}
+\addplot[cP,thick] coordinates {(0.001,0) (0.001173,0) (0.001375,0) (0.001613,0) (0.001892,0) (0.002218,0) (0.002602,0) (0.003051,0) (0.003578,0) (0.004196,0) (0.004921,0) (0.005771,4.992) (0.006768,4.992) (0.007937,5.014) (0.009308,5.014) (0.01092,8.595) (0.0128,8.632) (0.01501,8.632) (0.01761,11.38) (0.02065,13.49) (0.02422,13.54) (0.0284,15.31) (0.0333,16.76) (0.03906,18) (0.0458,19.15) (0.05372,20.83) (0.063,22.22) (0.07388,23.44) (0.08664,24.41) (0.1016,25.61) (0.1192,26.92) (0.1397,27.97) (0.1639,28.93) (0.1922,29.97) (0.2254,30.79) (0.2643,31.47) (0.31,31.76) (0.3635,31.47) (0.4263,30.27) (0.5,29.83)};\addlegendentry{surrogate $\widetilde I$ of \eqref{eq:surrogate}}
+\addplot[cS,thick,densely dashed] coordinates {(0.001,2.625) (0.001173,2.625) (0.001375,2.625) (0.001613,2.625) (0.001892,2.625) (0.002218,2.625) (0.002602,2.864) (0.003051,2.864) (0.003578,2.864) (0.004196,2.864) (0.004921,2.864) (0.005771,2.864) (0.006768,2.864) (0.007937,3.102) (0.009308,3.102) (0.01092,3.102) (0.0128,3.341) (0.01501,3.341) (0.01761,3.58) (0.02065,3.58) (0.02422,3.818) (0.0284,4.057) (0.0333,4.296) (0.03906,4.534) (0.0458,5.012) (0.05372,5.25) (0.063,5.728) (0.07388,6.444) (0.08664,6.921) (0.1016,7.637) (0.1192,8.591) (0.1397,9.546) (0.1639,10.74) (0.1922,12.17) (0.2254,13.84) (0.2643,15.99) (0.31,18.14) (0.3635,20.76) (0.4263,24.1) (0.5,29.49)};\addlegendentry{overhead $R(\beta)$}
+\addplot[black,densely dotted] coordinates {(0.1389,0) (0.1389,42)};
+\end{groupplot}
+\end{tikzpicture}
+\caption{(a) Throughput versus probe fraction for total mean load $\Lambda=108$ split equally over $J$ clusters. Markers: simulation of the proposed allocation ($2\times10^4$ test frames); error bars are 95\% intervals, at most 0.07 packets/frame in both panels and smaller than the markers. Solid lines: no-sensing throughput plus the surrogate net gain $\widetilde G$ of \eqref{eq:surrogate} for the equal integer plan $K_j=\lfloor\kappa_0\beta/J\rfloor$, with the exact overhead $R(\beta)$; the Monte Carlo 95\% half-width of the surrogate is at most 0.07. Dashed lines: no sensing. (b) Decomposition \eqref{eq:decomp} for $J=108$: simulated same-budget gain for the two allocations, the surrogate same-budget gain $\widetilde I$, and the exact overhead; the dotted line marks the designed probe fraction.}
+\label{fig:fbeta}
+\end{figure*}
+%%BLOCK clusters
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1,horizontal sep=1.6cm},width=0.47\textwidth,height=6.0cm,
+ xmode=log,xmin=1.8,xmax=120,xtick={2,3,6,12,27,54,108},xticklabels={2,3,6,12,27,54,108},
+ xlabel={Number of clusters $J$},grid=major,grid style={gray!15},
+ tick label style={font=\scriptsize},label style={font=\scriptsize},title style={font=\small}]
+\nextgroupplot[title={Total mean load $\Lambda=108$},ymin=30,ymax=96,ylabel={Throughput (packets/frame)},legend to name=clusterslegend,legend columns=3,legend style={font=\scriptsize,draw=none,/tikz/every even column/.append style={column sep=1.2em}},legend cell align=left]
+\addplot[cO,densely dotted,thick,mark=none,error bars/.cd,y dir=both,y explicit,error bar style={line width=0.5pt},error mark options={rotate=90,mark size=1.3pt,line width=0.5pt}] coordinates {(2,64.85) +- (0,0.0415) (3,65.06) +- (0,0.0421) (4,65.27) +- (0,0.0424) (6,65.72) +- (0,0.0427) (9,66.45) +- (0,0.0425) (12,67.23) +- (0,0.042) (18,68.84) +- (0,0.0423) (27,71.73) +- (0,0.0425) (36,74.76) +- (0,0.0448) (54,80.65) +- (0,0.0534) (108,92.24) +- (0,0.0825)};
+\addlegendentry{Known-count rule, no overhead}
+\addplot[cP,thick,mark=*,mark size=1.5pt,error bars/.cd,y dir=both,y explicit,error bar style={line width=0.5pt},error mark options={rotate=90,mark size=1.3pt,line width=0.5pt}] coordinates {(2,64.62) +- (0,0.0417) (3,64.6) +- (0,0.0425) (4,64.57) +- (0,0.043) (6,64.55) +- (0,0.0437) (9,64.54) +- (0,0.044) (12,64.57) +- (0,0.0443) (18,65.28) +- (0,0.037) (27,67.22) +- (0,0.0368) (36,69.28) +- (0,0.0377) (54,73.23) +- (0,0.0446) (108,81.44) +- (0,0.0641)};
+\addlegendentry{Proposed design}
+\addplot[cP,densely dashed,mark=o,mark size=1.5pt,error bars/.cd,y dir=both,y explicit,error bar style={line width=0.5pt},error mark options={rotate=90,mark size=1.3pt,line width=0.5pt}] coordinates {(2,64.62) +- (0,0.0417) (3,64.6) +- (0,0.0425) (4,64.57) +- (0,0.043) (6,64.55) +- (0,0.0437) (9,64.54) +- (0,0.044) (12,64.57) +- (0,0.0443) (18,65.27) +- (0,0.037) (27,67.15) +- (0,0.0368) (36,68.98) +- (0,0.0371) (54,72.46) +- (0,0.0423) (108,79.09) +- (0,0.0626)};
+\addlegendentry{Same plan, proportional allocation}
+\addplot[cT,mark=triangle*,mark size=1.5pt,error bars/.cd,y dir=both,y explicit,error bar style={line width=0.5pt},error mark options={rotate=90,mark size=1.3pt,line width=0.5pt}] coordinates {(2,61.95) +- (0,0.036) (3,62.13) +- (0,0.0364) (4,62.31) +- (0,0.0366) (6,62.69) +- (0,0.0368) (9,63.3) +- (0,0.0365) (12,63.93) +- (0,0.0359) (18,65.19) +- (0,0.0362) (27,67.16) +- (0,0.0368) (36,68.85) +- (0,0.0395) (54,71.31) +- (0,0.0466) (108,72.81) +- (0,0.0659)};
+\addlegendentry{Tuned fixed $\beta=0.03$}
+\addplot[cS,densely dashed,thick,mark=square*,mark size=1.3pt,error bars/.cd,y dir=both,y explicit,error bar style={line width=0.5pt},error mark options={rotate=90,mark size=1.3pt,line width=0.5pt}] coordinates {(2,64.62) +- (0,0.0417) (3,64.6) +- (0,0.0425) (4,64.57) +- (0,0.043) (6,64.55) +- (0,0.0437) (9,64.54) +- (0,0.044) (12,64.57) +- (0,0.0443) (18,64.53) +- (0,0.0461) (27,64.51) +- (0,0.0482) (36,64.44) +- (0,0.0503) (54,64.32) +- (0,0.0549) (108,64.06) +- (0,0.0685)};
+\addlegendentry{No sensing}
+\addplot[cZ,mark=diamond*,mark size=1.6pt,error bars/.cd,y dir=both,y explicit,error bar style={line width=0.5pt},error mark options={rotate=90,mark size=1.3pt,line width=0.5pt}] coordinates {(2,39.74) +- (0,0.00513) (3,39.73) +- (0,0.00633) (4,39.73) +- (0,0.00737) (6,39.69) +- (0,0.0527) (9,39.75) +- (0,0.0522) (12,39.89) +- (0,0.0512) (18,40.39) +- (0,0.0503) (27,41.97) +- (0,0.0482) (36,44.01) +- (0,0.0483) (54,48.49) +- (0,0.0539) (108,58.62) +- (0,0.052)};
+\addlegendentry{Demand-limited \cite{Zhao2023ISAC}, tuned $\beta$}
+\addplot[cH,mark=x,mark size=1.8pt,error bars/.cd,y dir=both,y explicit,error bar style={line width=0.5pt},error mark options={rotate=90,mark size=1.3pt,line width=0.5pt}] coordinates {(2,34.39) +- (0,0.00775) (3,34.58) +- (0,0.00708) (4,34.89) +- (0,0.00531) (6,35.41) +- (0,0.00335) (9,36.08) +- (0,0.00208) (12,36.7) +- (0,0.00246) (18,38.1) +- (0,0.00494) (27,40.82) +- (0,0.0104) (36,44.08) +- (0,0.0154) (54,50.77) +- (0,0.0233) (108,65.09) +- (0,0.0382)};
+\addlegendentry{Half-frame probing, $\beta=0.5$}
+\nextgroupplot[title={Total mean load $\Lambda=216$},ymin=60,ymax=118]
+\addplot[cO,densely dotted,thick,mark=none,error bars/.cd,y dir=both,y explicit,error bar style={line width=0.5pt},error mark options={rotate=90,mark size=1.3pt,line width=0.5pt}] coordinates {(2,77.4) +- (0,0.0042) (3,77.58) +- (0,0.00433) (4,77.76) +- (0,0.00443) (6,78.13) +- (0,0.00434) (9,78.72) +- (0,0.00379) (12,79.32) +- (0,0.00336) (18,80.59) +- (0,0.00239) (27,82.54) +- (0,0.00338) (36,84.79) +- (0,0.00609) (54,90.39) +- (0,0.0134) (108,110.8) +- (0,0.0316)};
+\addplot[cP,thick,mark=*,mark size=1.5pt,error bars/.cd,y dir=both,y explicit,error bar style={line width=0.5pt},error mark options={rotate=90,mark size=1.3pt,line width=0.5pt}] coordinates {(2,77.22) +- (0,0.0054) (3,77.22) +- (0,0.00657) (4,77.22) +- (0,0.00733) (6,77.22) +- (0,0.00894) (9,77.21) +- (0,0.0111) (12,77.18) +- (0,0.0129) (18,77.15) +- (0,0.0163) (27,77.1) +- (0,0.0203) (36,77.06) +- (0,0.0244) (54,78.64) +- (0,0.0163) (108,88.31) +- (0,0.0383)};
+\addplot[cP,densely dashed,mark=o,mark size=1.5pt,error bars/.cd,y dir=both,y explicit,error bar style={line width=0.5pt},error mark options={rotate=90,mark size=1.3pt,line width=0.5pt}] coordinates {(2,77.22) +- (0,0.0054) (3,77.22) +- (0,0.00657) (4,77.22) +- (0,0.00733) (6,77.22) +- (0,0.00894) (9,77.21) +- (0,0.0111) (12,77.18) +- (0,0.0129) (18,77.15) +- (0,0.0163) (27,77.1) +- (0,0.0203) (36,77.06) +- (0,0.0244) (54,77.66) +- (0,0.0237) (108,85.78) +- (0,0.052)};
+\addplot[cT,mark=triangle*,mark size=1.5pt,error bars/.cd,y dir=both,y explicit,error bar style={line width=0.5pt},error mark options={rotate=90,mark size=1.3pt,line width=0.5pt}] coordinates {(2,70.66) +- (0,0.00868) (3,70.77) +- (0,0.00899) (4,70.93) +- (0,0.00857) (6,71.36) +- (0,0.00685) (9,71.94) +- (0,0.00534) (12,72.39) +- (0,0.0052) (18,73.28) +- (0,0.00515) (27,74.53) +- (0,0.00704) (36,75.82) +- (0,0.00971) (54,78.37) +- (0,0.0164) (108,83.68) +- (0,0.0394)};
+\addplot[cS,densely dashed,thick,mark=square*,mark size=1.3pt,error bars/.cd,y dir=both,y explicit,error bar style={line width=0.5pt},error mark options={rotate=90,mark size=1.3pt,line width=0.5pt}] coordinates {(2,77.22) +- (0,0.0054) (3,77.22) +- (0,0.00657) (4,77.22) +- (0,0.00733) (6,77.22) +- (0,0.00894) (9,77.21) +- (0,0.0111) (12,77.18) +- (0,0.0129) (18,77.15) +- (0,0.0163) (27,77.1) +- (0,0.0203) (36,77.06) +- (0,0.0244) (54,76.96) +- (0,0.0312) (108,76.69) +- (0,0.0519)};
+\addplot[cZ,mark=diamond*,mark size=1.6pt,error bars/.cd,y dir=both,y explicit,error bar style={line width=0.5pt},error mark options={rotate=90,mark size=1.3pt,line width=0.5pt}] coordinates {(2,77.19) +- (0,0.00574) (3,77.16) +- (0,0.00718) (4,77.13) +- (0,0.0081) (6,77.06) +- (0,0.01) (9,76.97) +- (0,0.0123) (12,76.84) +- (0,0.0141) (18,76.67) +- (0,0.0173) (27,76.65) +- (0,0.0201) (36,77.26) +- (0,0.0241) (54,77.06) +- (0,0.031) (108,78.68) +- (0,0.0485)};
+\addplot[cH,mark=x,mark size=1.8pt,error bars/.cd,y dir=both,y explicit,error bar style={line width=0.5pt},error mark options={rotate=90,mark size=1.3pt,line width=0.5pt}] coordinates {(2,34.51) +- (0,0.00405) (3,32.33) +- (0,0.0145) (4,34.75) +- (0,0.0044) (6,34.94) +- (0,0.00395) (9,35.23) +- (0,0.00324) (12,35.64) +- (0,0.00242) (18,36.42) +- (0,0.00225) (27,37.68) +- (0,0.00407) (36,39.26) +- (0,0.00742) (54,43.58) +- (0,0.0156) (108,60.06) +- (0,0.0344)};
+\end{groupplot}
+\end{tikzpicture}
+\par\smallskip
+\pgfplotslegendfromname{clusterslegend}
+\par
+\caption{Throughput versus the number of clusters at fixed total mean load ($\kappa_0=21\,000$, $\rho=0$~dB, $\delta=0.05$). Every sensing scheme pays the probe and control time; the no-sensing allocation uses the whole frame. Half-frame probing at $\Lambda=216$ lies below the plotted range. Error bars: 95\% intervals of the throughput, at most 0.09 packets/frame; paired 95\% intervals of the gains of the proposed design are at most 0.05 packets/frame.}
+\label{fig:clusters}
+\end{figure*}
+%%BLOCK theory
+\begin{table*}[t]
+\centering
+\caption{Design rule versus simulation ($\kappa_0=21\,000$, $\rho=0$~dB, $\delta=0.05$). $\beta^{\mathrm v}$: probe fraction $J\lfloor S(Q^\star)/J\rfloor/\kappa_0$ of the common-band design of Proposition~\ref{prop:design}; $\beta_{\mathrm{sim}}$: best grid fraction on training frames for the proposed allocation. Gains over no sensing in packets/frame, with paired 95\% intervals; the no-sensing throughputs have 95\% half-widths of at most 0.10. Predicted: surrogate net gain $\widetilde G$ of \eqref{eq:surrogate} at the design plan, with the exact overhead $R(\beta)$ and the pointwise paired Monte Carlo standard-error half-width $1.96\,\mathrm{SE}$ of the calibration ($10^4$ prior draws), evaluated at the selected budget; it excludes surrogate error and selection uncertainty.}
+\label{tab:theory}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}rrrrrrrrrr@{}}
+\toprule
+ & & & & & & \multicolumn{3}{c}{Gain at $\beta^{\mathrm v}$} & Gain at $\beta_{\mathrm{sim}}$\\
+\cmidrule(lr){7-9}\cmidrule(lr){10-10}
+$\Lambda$ & $J$ & $\lambda$ & $\beta^{\mathrm v}$ & $\beta_{\mathrm{sim}}$ & No sensing & Proposed & Proportional & Predicted & Proposed\\
+\midrule
+108 & 3 & 36 & skip & skip & 64.60 & 0 & 0 & skip & 0\\
+108 & 9 & 12 & skip & skip & 64.54 & 0 & 0 & skip & 0\\
+108 & 12 & 9 & skip & skip & 64.57 & 0 & 0 & skip & 0\\
+108 & 18 & 6 & 0.021 & 0.020 & 64.53 & $+0.75\pm0.02$ & $+0.74\pm0.02$ & $+0.70\pm0.02$ & $+0.68\pm0.02$\\
+108 & 27 & 4 & 0.031 & 0.040 & 64.51 & $+2.71\pm0.03$ & $+2.63\pm0.02$ & $+2.77\pm0.03$ & $+2.69\pm0.03$\\
+108 & 36 & 3 & 0.050 & 0.050 & 64.44 & $+4.84\pm0.03$ & $+4.54\pm0.03$ & $+5.10\pm0.03$ & $+4.84\pm0.03$\\
+108 & 54 & 2 & 0.064 & 0.075 & 64.32 & $+8.92\pm0.03$ & $+8.14\pm0.03$ & $+9.73\pm0.04$ & $+8.90\pm0.03$\\
+108 & 108 & 1 & 0.139 & 0.150 & 64.06 & $+17.38\pm0.04$ & $+15.03\pm0.04$ & $+18.43\pm0.06$ & $+17.51\pm0.04$\\
+108 & 216 & 0.5 & 0.216 & 0.300 & 63.66 & $+22.80\pm0.06$ & $+20.25\pm0.07$ & $+22.56\pm0.08$ & $+22.83\pm0.05$\\
+108 & 432 & 0.25 & 0.350 & 0.300 & 40.89 & $+43.38\pm0.07$ & $+42.47\pm0.08$ & $+36.69\pm0.08$ & $+42.11\pm0.08$\\
+\midrule
+216 & 6 & 36 & skip & skip & 77.22 & 0 & 0 & skip & 0\\
+216 & 18 & 12 & skip & skip & 77.15 & 0 & 0 & skip & 0\\
+216 & 27 & 8 & skip & skip & 77.10 & 0 & 0 & skip & 0\\
+216 & 36 & 6 & skip & skip & 77.06 & 0 & 0 & skip & 0\\
+216 & 54 & 4 & 0.031 & 0.040 & 76.96 & $+1.68\pm0.03$ & $+0.70\pm0.04$ & $+1.58\pm0.03$ & $+1.58\pm0.03$\\
+216 & 108 & 2 & 0.082 & 0.100 & 76.69 & $+11.63\pm0.05$ & $+9.09\pm0.06$ & $+13.60\pm0.04$ & $+11.30\pm0.05$\\
+\bottomrule
+\end{tabular}
+\end{table*}
+%%BLOCK snr
+\begin{figure}[pos=t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=\columnwidth,height=5.8cm,xmode=log,xmin=0.9,xmax=60,ymin=-0.005,ymax=0.2,scaled y ticks=false,yticklabel style={/pgf/number format/fixed,/pgf/number format/precision=2},
+ xtick={1,2,4,9,18,36,54},xticklabels={1,2,4,9,18,36,54},
+ xlabel={Mean active devices per cluster $\lambda=108/J$},ylabel={Probe fraction},grid=major,grid style={gray!15},
+ tick label style={font=\scriptsize},label style={font=\scriptsize},
+ legend style={font=\scriptsize,at={(0.98,0.98)},anchor=north east,draw=none,fill=white,fill opacity=0.85,text opacity=1},legend cell align=left]
+\addplot[cS,only marks,mark=square*,mark size=1.7pt] coordinates {(54,0) (36,0) (27,0) (18,0) (12,0) (9,0) (6,0.03) (4,0.04) (3,0.05) (2,0.1) (1,0.15)};
+\addlegendentry{simulation, $\rho=-5$~dB}
+\addplot[cS,thick,forget plot] coordinates {(1,0.1954) (1.091,0.1603) (1.2,0.15) (1.333,0.1543) (1.5,0.1303) (1.636,0.1163) (1.8,0.09714) (2,0.09257) (2.16,0.08333) (2.4,0.08786) (2.7,0.06857) (3,0.06343) (3.273,0.05343) (3.6,0.05) (4,0.045) (4.5,0.03543) (4.909,0.03562) (5.4,0.03048) (6,0.02571) (6.75,0) (7.714,0) (9,0) (10.8,0) (12,0) (13.5,0) (18,0) (21.6,0) (27,0) (36,0) (54,0)};
+\addplot[cP,only marks,mark=*,mark size=1.7pt] coordinates {(54,0) (36,0) (27,0) (18,0) (12,0) (9,0) (6,0.02) (4,0.04) (3,0.05) (2,0.075) (1,0.15)};
+\addlegendentry{simulation, $\rho=0$~dB}
+\addplot[cP,thick,forget plot] coordinates {(1,0.1389) (1.091,0.1179) (1.2,0.1071) (1.333,0.09257) (1.5,0.09257) (1.636,0.07857) (1.8,0.08286) (2,0.06429) (2.16,0.06429) (2.4,0.06429) (2.7,0.04952) (3,0.04971) (3.273,0.03929) (3.6,0.03571) (4,0.03086) (4.5,0.03086) (4.909,0.02619) (5.4,0.02571) (6,0.02143) (6.75,0.02133) (7.714,0) (9,0) (10.8,0) (12,0) (13.5,0) (18,0) (21.6,0) (27,0) (36,0) (54,0)};
+\addplot[cT,only marks,mark=triangle*,mark size=1.7pt] coordinates {(54,0) (36,0) (27,0) (18,0) (12,0) (9,0) (6,0.02) (4,0.03) (3,0.05) (2,0.075) (1,0.15)};
+\addlegendentry{simulation, $\rho=5$~dB}
+\addplot[cT,thick,forget plot] coordinates {(1,0.09257) (1.091,0.09429) (1.2,0.08571) (1.333,0.07714) (1.5,0.06857) (1.636,0.07857) (1.8,0.06857) (2,0.06429) (2.16,0.05476) (2.4,0.04929) (2.7,0.04) (3,0.04457) (3.273,0.03929) (3.6,0.03571) (4,0.03086) (4.5,0.03086) (4.909,0.02619) (5.4,0.02571) (6,0.02143) (6.75,0.02133) (7.714,0) (9,0) (10.8,0) (12,0) (13.5,0) (18,0) (21.6,0) (27,0) (36,0) (54,0)};
+\end{axis}
+\end{tikzpicture}
+\caption{Probe fraction versus per-cluster load at total mean load 108 ($\kappa_0=21\,000$, $\delta=0.05$). Markers: best grid fraction for the proposed allocation on training frames. Lines: common-band design of Proposition~\ref{prop:design} at integer $J$ ($\lambda=108/J$), zero where it skips.}
+\label{fig:snr}
+\end{figure}
+%%BLOCK design
+\begin{figure}[pos=t]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=\columnwidth,height=5.8cm,xmode=log,ymode=log,xmin=1000,xmax=200000,ymin=0.8,ymax=110,
+ xlabel={Probe samples of the full band per frame $\kappa_0$},ylabel={Mean active devices per cluster $\lambda$},grid=major,grid style={gray!15},
+ tick label style={font=\scriptsize},label style={font=\scriptsize},
+ legend style={font=\scriptsize,at={(0.5,-0.22)},anchor=north,draw=none},legend columns=2,legend cell align=left]
+\addplot[cP,thick] coordinates {(1441,1.181) (1730,1.611) (2077,2.014) (2493,2.426) (2993,2.816) (3593,3.228) (4313,3.654) (5177,4.086) (6215,4.512) (7461,4.922) (8957,5.368) (1.075e+04,5.783) (1.291e+04,6.153) (1.549e+04,6.547) (1.86e+04,6.966) (2.233e+04,7.32) (2.681e+04,7.693) (3.218e+04,7.985) (3.863e+04,8.391) (4.637e+04,8.709) (5.567e+04,8.928) (6.683e+04,9.267) (8.022e+04,9.499) (9.63e+04,9.738) (1.156e+05,9.983) (1.388e+05,10.23) (1.666e+05,10.49) (2e+05,10.62)};
+\addlegendentry{$\rho=0$~dB, $\delta=0.05$}
+\addplot[cP,densely dashed] coordinates {(1000,3.35) (1200,4.683) (1441,6.153) (1730,7.886) (2077,9.86) (2493,12.02) (2993,14.67) (3593,17.45) (4313,20.76) (5177,24.39) (6215,28.31) (7461,32.45) (8957,37.19) (1.075e+04,41.58) (1.291e+04,46.5) (1.549e+04,51.99)};
+\addlegendentry{$\rho=0$~dB, $\delta=0$}
+\addplot[cS,thick] coordinates {(5177,1.824) (6215,2.614) (7461,3.228) (8957,3.84) (1.075e+04,4.402) (1.291e+04,4.922) (1.549e+04,5.368) (1.86e+04,5.855) (2.233e+04,6.308) (2.681e+04,6.795) (3.218e+04,7.23) (3.863e+04,7.598) (4.637e+04,7.985) (5.567e+04,8.287) (6.683e+04,8.602) (8.022e+04,8.928) (9.63e+04,9.267) (1.156e+05,9.499) (1.388e+05,9.86) (1.666e+05,10.11) (2e+05,10.23)};
+\addlegendentry{$\rho=-5$~dB, $\delta=0.05$}
+\addplot[cT,thick] coordinates {(1000,1.459) (1200,1.757) (1441,2.065) (1730,2.396) (2077,2.747) (2493,3.11) (2993,3.477) (3593,3.84) (4313,4.241) (5177,4.626) (6215,4.983) (7461,5.368) (8957,5.783) (1.075e+04,6.153) (1.291e+04,6.547) (1.549e+04,6.88) (1.86e+04,7.23) (2.233e+04,7.598) (2.681e+04,7.985) (3.218e+04,8.287) (3.863e+04,8.602) (4.637e+04,8.928) (5.567e+04,9.152) (6.683e+04,9.382) (8.022e+04,9.738) (9.63e+04,9.983) (1.156e+05,10.11) (1.388e+05,10.36) (1.666e+05,10.62) (2e+05,10.75)};
+\addlegendentry{$\rho=5$~dB, $\delta=0.05$}
+\addplot[black,only marks,mark=*,mark size=1.6pt] coordinates {(7000,4) (7000,2) (7000,1) (2.1e+04,6) (2.1e+04,4) (2.1e+04,3) (2.1e+04,2) (2.1e+04,1) (6.3e+04,9) (6.3e+04,4) (6.3e+04,2) (6.3e+04,1)};\addlegendentry{simulation: sensing pays}
+\addplot[black,only marks,mark=o,mark size=1.8pt] coordinates {(7000,36) (7000,18) (7000,9) (2.1e+04,54) (2.1e+04,36) (2.1e+04,27) (2.1e+04,18) (2.1e+04,12) (2.1e+04,9) (6.3e+04,36) (6.3e+04,18)};\addlegendentry{simulation: skip}
+\end{axis}
+\end{tikzpicture}
+\caption{Local linear-price screening approximation at total mean load 108, using the quadratic weights in condition \eqref{eq:sense}; the curves do not certify the sign of the calibrated or true gain. Markers: simulation at $\rho=0$~dB and $\delta=0.05$, filled when the best grid fraction beats no sensing on test frames by more than the paired 95\% interval.}
+\label{fig:design}
+\end{figure}
+%%BLOCK load
+\begin{figure}[pos=t]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=1 by 2,vertical sep=0.9cm,xticklabels at=edge bottom},width=\columnwidth,height=4.6cm,
+ xmin=10,xmax=310,grid=major,grid style={gray!15},tick label style={font=\scriptsize},label style={font=\scriptsize}]
+\nextgroupplot[ylabel={Throughput (packets/frame)},ymin=0,ymax=95,legend style={font=\scriptsize,at={(0.5,1.04)},anchor=south,draw=none},legend cell align=left,legend columns=2]
+\addplot[cO,densely dotted,thick,error bars/.cd,y dir=both,y explicit,error bar style={line width=0.5pt},error mark options={rotate=90,mark size=1.3pt,line width=0.5pt}] coordinates {(20,19.47) +- (0,0.0576) (40,36.16) +- (0,0.0659) (60,49.17) +- (0,0.0619) (80,59.33) +- (0,0.0544) (100,66.98) +- (0,0.0461) (140,76.63) +- (0,0.0271) (180,80.62) +- (0,0.00938) (220,80.96) +- (0,0.00256) (260,80.53) +- (0,0.00257) (300,80.15) +- (0,0.00263)};
+\addlegendentry{Known-count rule}
+\addplot[cP,thick,mark=*,mark size=1.4pt,error bars/.cd,y dir=both,y explicit,error bar style={line width=0.5pt},error mark options={rotate=90,mark size=1.3pt,line width=0.5pt}] coordinates {(20,19.32) +- (0,0.0564) (40,35.35) +- (0,0.0627) (60,47.5) +- (0,0.0576) (80,56.77) +- (0,0.0494) (100,63.55) +- (0,0.0406) (140,71.81) +- (0,0.0349) (180,76.29) +- (0,0.0224) (220,77.08) +- (0,0.0171) (260,75.31) +- (0,0.0205) (300,71.8) +- (0,0.0269)};
+\addlegendentry{Proposed design}
+\addplot[cP,dashed,mark=o,mark size=1.4pt,error bars/.cd,y dir=both,y explicit,error bar style={line width=0.5pt},error mark options={rotate=90,mark size=1.3pt,line width=0.5pt}] coordinates {(20,19.32) +- (0,0.0564) (40,35.35) +- (0,0.0622) (60,47.51) +- (0,0.0572) (80,56.76) +- (0,0.0488) (100,63.52) +- (0,0.0403) (140,71.81) +- (0,0.0349) (180,76.29) +- (0,0.0224) (220,77.08) +- (0,0.0171) (260,75.31) +- (0,0.0205) (300,73.54) +- (0,0.0114)};
+\addlegendentry{Proposed alloc., tuned $\beta$}
+\addplot[cT,mark=triangle*,mark size=1.4pt,error bars/.cd,y dir=both,y explicit,error bar style={line width=0.5pt},error mark options={rotate=90,mark size=1.3pt,line width=0.5pt}] coordinates {(20,19.09) +- (0,0.0553) (40,35.01) +- (0,0.0624) (60,47.28) +- (0,0.0579) (80,56.65) +- (0,0.0497) (100,63.48) +- (0,0.0404) (140,71.81) +- (0,0.0349) (180,76.29) +- (0,0.0224) (220,77.26) +- (0,0.0163) (260,77.26) +- (0,0.0138) (300,77.25) +- (0,0.0118)};
+\addlegendentry{Proportional + access ctrl.}
+\addplot[cS,dashed,mark=square,mark size=1.2pt,error bars/.cd,y dir=both,y explicit,error bar style={line width=0.5pt},error mark options={rotate=90,mark size=1.3pt,line width=0.5pt}] coordinates {(20,18.17) +- (0,0.052) (40,33.09) +- (0,0.0607) (60,45.02) +- (0,0.0599) (80,54.64) +- (0,0.0552) (100,62.08) +- (0,0.0491) (140,71.81) +- (0,0.0349) (180,76.29) +- (0,0.0224) (220,77.08) +- (0,0.0171) (260,75.31) +- (0,0.0205) (300,71.8) +- (0,0.0269)};
+\addlegendentry{No sensing}
+\addplot[cZ,mark=diamond*,mark size=1.4pt,error bars/.cd,y dir=both,y explicit,error bar style={line width=0.5pt},error mark options={rotate=90,mark size=1.3pt,line width=0.5pt}] coordinates {(20,12.92) +- (0,0.0322) (40,19.88) +- (0,0.031) (60,25.75) +- (0,0.0346) (80,31.93) +- (0,0.04) (100,37.98) +- (0,0.0478) (140,51.58) +- (0,0.0573) (180,66.21) +- (0,0.0172) (220,76.89) +- (0,0.0166) (260,76.54) +- (0,0.0153) (300,77.24) +- (0,0.0142)};
+\addlegendentry{Demand-limited}
+\nextgroupplot[xlabel={Total mean load $\Lambda$ ($J=20$)},ylabel={PLR},ymin=0,ymax=1]
+\addplot[cP,thick,mark=*,mark size=1.4pt,error bars/.cd,y dir=both,y explicit,error bar style={line width=0.5pt},error mark options={rotate=90,mark size=1.3pt,line width=0.5pt}] coordinates {(20,0.03399) +- (0,0.00282) (40,0.1163) +- (0,0.00157) (60,0.2084) +- (0,0.00096) (80,0.2904) +- (0,0.000618) (100,0.3645) +- (0,0.000406) (140,0.4871) +- (0,0.000249) (180,0.5761) +- (0,0.000124) (220,0.6496) +- (0,7.76e-05) (260,0.7104) +- (0,7.89e-05) (300,0.7607) +- (0,8.98e-05)};
+\addplot[cP,dashed,mark=o,mark size=1.4pt,error bars/.cd,y dir=both,y explicit,error bar style={line width=0.5pt},error mark options={rotate=90,mark size=1.3pt,line width=0.5pt}] coordinates {(20,0.03382) +- (0,0.00282) (40,0.1162) +- (0,0.00156) (60,0.2082) +- (0,0.000953) (80,0.2905) +- (0,0.00061) (100,0.3648) +- (0,0.000403) (140,0.4871) +- (0,0.000249) (180,0.5761) +- (0,0.000124) (220,0.6496) +- (0,7.76e-05) (260,0.7104) +- (0,7.89e-05) (300,0.7549) +- (0,3.79e-05)};
+\addplot[cT,mark=triangle*,mark size=1.4pt,error bars/.cd,y dir=both,y explicit,error bar style={line width=0.5pt},error mark options={rotate=90,mark size=1.3pt,line width=0.5pt}] coordinates {(20,0.04541) +- (0,0.00276) (40,0.1246) +- (0,0.00156) (60,0.2119) +- (0,0.000964) (80,0.2918) +- (0,0.000621) (100,0.3652) +- (0,0.000404) (140,0.4871) +- (0,0.000249) (180,0.5761) +- (0,0.000124) (220,0.6488) +- (0,7.41e-05) (260,0.7028) +- (0,5.31e-05) (300,0.7425) +- (0,3.93e-05)};
+\addplot[cS,dashed,mark=square,mark size=1.2pt,error bars/.cd,y dir=both,y explicit,error bar style={line width=0.5pt},error mark options={rotate=90,mark size=1.3pt,line width=0.5pt}] coordinates {(20,0.09144) +- (0,0.0026) (40,0.1728) +- (0,0.00152) (60,0.2497) +- (0,0.000999) (80,0.317) +- (0,0.00069) (100,0.3792) +- (0,0.000491) (140,0.4871) +- (0,0.000249) (180,0.5761) +- (0,0.000124) (220,0.6496) +- (0,7.76e-05) (260,0.7104) +- (0,7.89e-05) (300,0.7607) +- (0,8.98e-05)};
+\addplot[cZ,mark=diamond*,mark size=1.4pt,error bars/.cd,y dir=both,y explicit,error bar style={line width=0.5pt},error mark options={rotate=90,mark size=1.3pt,line width=0.5pt}] coordinates {(20,0.3539) +- (0,0.00161) (40,0.5031) +- (0,0.000776) (60,0.5708) +- (0,0.000577) (80,0.6009) +- (0,0.0005) (100,0.6202) +- (0,0.000478) (140,0.6316) +- (0,0.000409) (180,0.6321) +- (0,9.58e-05) (220,0.6505) +- (0,7.55e-05) (260,0.7056) +- (0,5.9e-05) (300,0.7425) +- (0,4.74e-05)};
+\end{groupplot}
+\end{tikzpicture}
+\caption{Throughput and packet loss ratio versus total mean load for $J=20$ Poisson clusters. The design skips sensing from $\Lambda=140$ upward. Access control sets the transmission probability $\min(1,N_j/\widehat M_j)$ in each cluster, with the probe fraction tuned on training frames. Error bars: 95\% intervals, at most 0.07 packets/frame for the throughput and 0.0029 for the PLR.}
+\label{fig:load}
+\end{figure}
+%%BLOCK disp
+\begin{table}[t]
+\centering
+\caption{Bursty (negative binomial) traffic with shape $\nu$ ($\nu=\infty$: Poisson) and dispersion $D=1+\lambda/\nu$; total mean load 108. Gains over no sensing (packets/frame) at the designed fraction $\beta^{\mathrm v}$: simulated for the proposed allocation, with paired 95\% interval, and surrogate prediction $\widetilde G$ of \eqref{eq:surrogate}. The no-sensing throughputs have 95\% half-widths of at most 0.20 and the predictions pointwise paired Monte Carlo half-widths $1.96\,\mathrm{SE}$ of at most 0.19; the latter exclude surrogate error and selection uncertainty.}
+\label{tab:disp}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+$J$ & $\nu$ & $D$ & $\beta^{\mathrm v}$ & No sensing & Gain (sim.) & Gain (pred.)\\
+\midrule
+3 & $\infty$ & 1.00 & skip & 64.60 & 0 & skip\\
+3 & 20 & 2.80 & skip & 63.42 & 0 & skip\\
+3 & 5 & 8.20 & 0.007 & 60.08 & $+1.12\pm0.04$ & $+1.12$\\
+3 & 2 & 19.00 & 0.007 & 54.28 & $+4.53\pm0.08$ & $+4.47$\\
+3 & 1 & 37.00 & 0.007 & 47.24 & $+8.51\pm0.13$ & $+8.32$\\
+\midrule
+20 & 20 & 1.27 & 0.026 & 63.31 & $+2.26\pm0.03$ & $+2.23$\\
+20 & 5 & 2.08 & 0.030 & 59.92 & $+5.39\pm0.04$ & $+5.44$\\
+20 & 2 & 3.70 & 0.030 & 54.31 & $+10.58\pm0.05$ & $+10.53$\\
+20 & 1 & 6.40 & 0.030 & 47.04 & $+16.88\pm0.08$ & $+16.82$\\
+\bottomrule
+\end{tabular}
+\end{table}
+%%BLOCK hetero
+\begin{table}[t]
+\centering
+\caption{Heterogeneous loads: $J=50$, Zipf profile $\lambda_j\propto j^{-s}$ with exponent $s$, total mean load 108. No-sensing rows are exact expectations; the integer optimum and the one-RU floor are solved by dynamic programming. $p_{\min}$ is the smallest service probability $p_j$. 95\% half-widths of the simulated rows are at most 0.06 for $F$, 0.0006 for the PLR, 0.0011 for Jain's index and 0.0031 for $p_{\min}$ (bootstrap over test frames for the last two).}
+\label{tab:hetero}
+\footnotesize
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}rlrrrr@{}}
+\toprule
+$s$ & Scheme & $F$ & PLR & Jain & $p_{\min}$\\
+\midrule
+0 & No sensing, proportional & 64.37 & 0.404 & 0.998 & 0.583\\
+ & No sensing, integer optimum & 64.37 & 0.404 & 0.998 & 0.583\\
+ & No sensing, one-RU floor & 64.37 & 0.404 & 0.998 & 0.583\\
+ & Common sub-band ($\beta=0.064$) & 72.48 & 0.329 & 1.000 & 0.667\\
+ & Per-relay plan ($\beta=0.064$) & 72.48 & 0.329 & 1.000 & 0.666\\
+ & Demand-limited & 47.59 & 0.559 & 1.000 & 0.437\\
+ & Known-count rule & 79.44 & 0.264 & 1.000 & 0.730\\
+\midrule
+0.5 & No sensing, proportional & 64.39 & 0.404 & 0.997 & 0.528\\
+ & No sensing, integer optimum & 64.39 & 0.404 & 0.997 & 0.532\\
+ & No sensing, one-RU floor & 64.39 & 0.404 & 0.997 & 0.532\\
+ & Common sub-band ($\beta=0.060$) & 72.04 & 0.333 & 0.998 & 0.602\\
+ & Per-relay plan ($\beta=0.060$) & 72.03 & 0.333 & 0.998 & 0.602\\
+ & Demand-limited & 47.99 & 0.556 & 0.987 & 0.366\\
+ & Known-count rule & 78.94 & 0.269 & 0.997 & 0.655\\
+\midrule
+1 & No sensing, proportional & 64.37 & 0.404 & 0.994 & 0.472\\
+ & No sensing, integer optimum & 64.37 & 0.404 & 0.994 & 0.483\\
+ & No sensing, one-RU floor & 64.37 & 0.404 & 0.994 & 0.483\\
+ & Common sub-band ($\beta=0.060$) & 70.48 & 0.347 & 0.992 & 0.587\\
+ & Per-relay plan ($\beta=0.060$) & 70.46 & 0.348 & 0.993 & 0.587\\
+ & Demand-limited & 48.16 & 0.554 & 0.957 & 0.366\\
+ & Known-count rule & 76.89 & 0.288 & 0.991 & 0.634\\
+\midrule
+1.5 & No sensing, proportional & 63.46 & 0.412 & 0.689 & 0.000\\
+ & No sensing, integer optimum & 63.49 & 0.412 & 0.745 & 0.000\\
+ & No sensing, one-RU floor & 63.04 & 0.416 & 0.969 & 0.450\\
+ & Common sub-band ($\beta=0.050$) & 67.19 & 0.378 & 0.989 & 0.580\\
+ & Per-relay plan ($\beta=0.045$) & 67.20 & 0.378 & 0.992 & 0.581\\
+ & Demand-limited & 45.75 & 0.576 & 0.945 & 0.366\\
+ & Known-count rule & 72.79 & 0.326 & 0.986 & 0.620\\
+
+\bottomrule
+\end{tabular}
+\end{table}
+%%BLOCK heterosnr
+\begin{table}[t]
+\centering
+\caption{Known heterogeneous probe SNR: 50 equally loaded clusters, total mean load 108, half of the relays at each listed SNR. Both plans use the proposed allocation; $\Delta$ is the per-relay plan minus the common sub-band with its paired 95\% interval ($2\times10^4$ test frames). The throughputs $F_{\mathrm{com}}$ and $F_{\mathrm{rel}}$ have 95\% half-widths of at most 0.05 packets/frame.}
+\label{tab:heterosnr}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+SNRs (dB) & $\beta_{\mathrm{com}}$ & $\beta_{\mathrm{rel}}$ & $F_{\mathrm{com}}$ & $F_{\mathrm{rel}}$ & $\Delta$\\
+\midrule
+0, 0 & 0.064 & 0.064 & 72.46 & 72.45 & $-0.003\pm0.002$\\
+-5, 5 & 0.069 & 0.069 & 71.33 & 71.40 & $+0.073\pm0.005$\\
+-15, 5 & 0.040 & 0.026 & 67.72 & 68.38 & $+0.668\pm0.009$\\
+\bottomrule
+\end{tabular}
+\end{table}
+%%BLOCK ablation
+\begin{table*}[t]
+\centering
+\caption{Use of the reports at the designed probe plan ($\kappa_0=21\,000$, $\rho=0$~dB, $\delta=0.05$). Throughput in packets/frame for three allocation rules that use the same reports and the same $Q_\beta$, and for known-count allocations without overhead.}
+\label{tab:ablation}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}rrrrrrrrrrr@{}}
+\toprule
+ & & & & \multicolumn{3}{c}{Sensing at $\beta^{\mathrm v}$} & \multicolumn{2}{c}{Proposed minus} & \multicolumn{2}{c}{Known counts}\\
+\cmidrule(lr){5-7}\cmidrule(lr){8-9}\cmidrule(lr){10-11}
+$\Lambda$ & $J$ & $\lambda$ & No sensing & Proposed & Prop.\ to $\widehat M_j$ & Prop.\ to $\widetilde M_j^+$ & prop.\ to $\widehat M_j$ & prop.\ to $\widetilde M_j^+$ & Proportional & Proposed\\
+\midrule
+108 & 18 & 6 & 64.53 & 65.28 & 65.27 & 64.94 & $+0.009\pm0.002$ & $+0.343\pm0.005$ & 68.80 & 68.84\\
+108 & 27 & 4 & 64.51 & 67.22 & 67.15 & 66.90 & $+0.073\pm0.004$ & $+0.323\pm0.006$ & 71.43 & 71.73\\
+108 & 36 & 3 & 64.44 & 69.28 & 68.98 & 69.04 & $+0.306\pm0.007$ & $+0.248\pm0.007$ & 73.99 & 74.76\\
+108 & 54 & 2 & 64.32 & 73.23 & 72.46 & 72.90 & $+0.777\pm0.012$ & $+0.333\pm0.010$ & 78.66 & 80.65\\
+108 & 108 & 1 & 64.06 & 81.44 & 79.09 & 80.61 & $+2.358\pm0.020$ & $+0.833\pm0.016$ & 87.77 & 92.24\\
+216 & 108 & 2 & 76.69 & 88.31 & 85.78 & 82.78 & $+2.534\pm0.032$ & $+5.534\pm0.042$ & 109.96 & 110.81\\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize The differences carry paired 95\% intervals; the throughputs have 95\% half-widths of at most 0.09 packets/frame.
+\end{table*}
+%%BLOCK robust
+\begin{table}[t]
+\centering
+\caption{Model mismatch at total mean load 108. The design is frozen at its nominal value ($\beta=0.0257$ for $J=20$, $0.0643$ for $J=54$), and the no-sensing allocation faces the same mismatch; the test frames are independent of those of Table~\ref{tab:theory}. Entries: throughput without sensing and gain of the proposed design (packets/frame); 95\% half-widths are at most 0.06 for the no-sensing throughputs and, paired, 0.06 for the gains.}
+\label{tab:robust}
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.3cm}rrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{$J=20$} & \multicolumn{2}{c}{$J=54$}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Mismatch & No sens. & Gain & No sens. & Gain\\
+\midrule
+Nominal model & 64.54 & $+1.16$ & 64.40 & $+8.86$\\
+Unknown probe-power factor per relay, uniform in $[0.5,2]$ & 64.55 & $-1.19$ & 64.41 & $+4.59$\\
+Log-normal per-device probe power, 4~dB spread & 64.53 & $-2.21$ & 64.41 & $-2.19$\\
+Probe SNR $-3$~dB, assumed 0~dB & 64.50 & $+0.25$ & 64.39 & $+3.59$\\
+20\% of the active set renewed before access & 64.53 & $-0.69$ & 64.38 & $+1.18$\\
+Probe leakage 5\% from each of 2 neighbors & 64.51 & $+0.92$ & 64.36 & $+8.05$\\
+Mean load overestimated by 25\% & 64.52 & $+1.16$ & 64.36 & $+8.87$\\
+Mean load underestimated by 25\% & 64.54 & $+1.15$ & 64.40 & $+8.83$\\
+\bottomrule
+\end{tabular}
+\end{table}

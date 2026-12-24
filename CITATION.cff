@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Simulation code and results for activity sensing and resource allocation in satellite-terrestrial relay networks"
+version: 1.0.0
+date-released: 2026-12-24
+authors:
+  - family-names: Bhardwaj
+    given-names: Sumeet
+    affiliation: "Indian Institute of Technology Indore"
+  - family-names: Roy
+    given-names: Dibbendu
+    affiliation: "Indian Institute of Technology Kharagpur"
+    orcid: "https://orcid.org/0000-0002-2246-9905"
+repository-code: "https://github.com/dibbend8/strn-activity-sensing"

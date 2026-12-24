@@ -1,0 +1,371 @@
+{
+ "version": 10,
+ "provenance": {
+  "numerical_revision": 10,
+  "source_sha256": {
+   "isac_ra_sim.py": "0f0ae5143ec8a376218b51e435dd690b4eb116eb67774753f88335f4972accb6",
+   "ceilings.py": "b5250a9dfe854685ee729d66f45204d6a6f7336c0b8179995efc8883212584f2",
+   "design_v9.py": "3ed0e69e35119fb20a40b7f167ec6d987eb45cfdad96cfa8e8ea1f9e3a09f5e0",
+   "v9common.py": "673793fe7f3c7624e4f50efc170295668ee581373222a40fbc0d51d452f621f5",
+   "reproducibility.py": "0c19e0903222c1840c776659946fc5f25eddd02bcf2a22a4a0767bfb828015e5",
+   "section4_numbers.py": "d8bacbacf474e0ed268ccb5e95554e5aea04ec453a4fc9b86151c9a58a0c5a69"
+  },
+  "python": "3.12.7",
+  "numpy": "1.26.4",
+  "scipy": "1.13.1",
+  "posterior_evaluation": "direct finite-support, full RU domain",
+  "prior_tail_tolerance": 1e-12
+ },
+ "prices": [
+  {
+   "J": 108,
+   "model": "poisson",
+   "r_nb": 5.0,
+   "lam": 1.0,
+   "Q": 199,
+   "varpi0": 0.17117638497144755,
+   "varpi_star": 0.10000000000000239,
+   "demand_at_varpi0": 147.7308581246332
+  },
+  {
+   "J": 20,
+   "model": "nb",
+   "r_nb": 1.0,
+   "lam": 5.4,
+   "Q": 199,
+   "varpi0": 0.16044103561972842,
+   "varpi_star": 0.16436684209941116,
+   "demand_at_varpi0": 203.92187331132044
+  }
+ ],
+ "envelope": [
+  {
+   "Q": 199,
+   "frames": 20000,
+   "seed": 4000199,
+   "envelope_definition": "observed majorant gap at the selected maximizer",
+   "mean_env": -5.184297435789631e-16,
+   "frac_env_positive": 0.0,
+   "rule_known_count_throughput": 65.42428693655306,
+   "tag": "J=12 equal"
+  },
+  {
+   "Q": 185,
+   "frames": 20000,
+   "seed": 4000185,
+   "envelope_definition": "observed majorant gap at the selected maximizer",
+   "mean_env": -5.239808587020889e-16,
+   "frac_env_positive": 0.0,
+   "rule_known_count_throughput": 62.92001552853898,
+   "tag": "J=12 equal"
+  },
+  {
+   "Q": 170,
+   "frames": 20000,
+   "seed": 4000170,
+   "envelope_definition": "observed majorant gap at the selected maximizer",
+   "mean_env": -5.366818101038006e-16,
+   "frac_env_positive": 0.0,
+   "rule_known_count_throughput": 59.91120782986952,
+   "tag": "J=12 equal"
+  },
+  {
+   "Q": 199,
+   "frames": 20000,
+   "seed": 4000209,
+   "envelope_definition": "observed majorant gap at the selected maximizer",
+   "mean_env": -2.966515921798418e-17,
+   "frac_env_positive": 0.0,
+   "rule_known_count_throughput": 67.06585133231465,
+   "tag": "J=18 equal"
+  },
+  {
+   "Q": 185,
+   "frames": 20000,
+   "seed": 4000195,
+   "envelope_definition": "observed majorant gap at the selected maximizer",
+   "mean_env": -2.8244073746463984e-17,
+   "frac_env_positive": 0.0,
+   "rule_known_count_throughput": 64.60050346592823,
+   "tag": "J=18 equal"
+  },
+  {
+   "Q": 170,
+   "frames": 20000,
+   "seed": 4000180,
+   "envelope_definition": "observed majorant gap at the selected maximizer",
+   "mean_env": -2.999822612537173e-17,
+   "frac_env_positive": 0.0,
+   "rule_known_count_throughput": 61.58668522632973,
+   "tag": "J=18 equal"
+  },
+  {
+   "Q": 199,
+   "frames": 20000,
+   "seed": 4000219,
+   "envelope_definition": "observed majorant gap at the selected maximizer",
+   "mean_env": -5.329070518200751e-19,
+   "frac_env_positive": 0.0,
+   "rule_known_count_throughput": 69.9908092021156,
+   "tag": "J=27 equal"
+  },
+  {
+   "Q": 185,
+   "frames": 20000,
+   "seed": 4000205,
+   "envelope_definition": "observed majorant gap at the selected maximizer",
+   "mean_env": -7.327471962526033e-19,
+   "frac_env_positive": 0.0,
+   "rule_known_count_throughput": 67.53696830231475,
+   "tag": "J=27 equal"
+  },
+  {
+   "Q": 170,
+   "frames": 20000,
+   "seed": 4000190,
+   "envelope_definition": "observed majorant gap at the selected maximizer",
+   "mean_env": -1.1102230246251566e-18,
+   "frac_env_positive": 0.0,
+   "rule_known_count_throughput": 64.57078848604581,
+   "tag": "J=27 equal"
+  },
+  {
+   "Q": 199,
+   "frames": 20000,
+   "seed": 4000229,
+   "envelope_definition": "observed majorant gap at the selected maximizer",
+   "mean_env": -1.7763568394002505e-19,
+   "frac_env_positive": 0.0,
+   "rule_known_count_throughput": 73.12508449152743,
+   "tag": "J=36 equal"
+  },
+  {
+   "Q": 185,
+   "frames": 20000,
+   "seed": 4000215,
+   "envelope_definition": "observed majorant gap at the selected maximizer",
+   "mean_env": -1.1102230246251566e-19,
+   "frac_env_positive": 0.0,
+   "rule_known_count_throughput": 70.81147434193632,
+   "tag": "J=36 equal"
+  },
+  {
+   "Q": 170,
+   "frames": 20000,
+   "seed": 4000200,
+   "envelope_definition": "observed majorant gap at the selected maximizer",
+   "mean_env": -7.105427357601002e-19,
+   "frac_env_positive": 0.0,
+   "rule_known_count_throughput": 67.89243344345229,
+   "tag": "J=36 equal"
+  },
+  {
+   "Q": 199,
+   "frames": 20000,
+   "seed": 4000239,
+   "envelope_definition": "observed majorant gap at the selected maximizer",
+   "mean_env": 0.0,
+   "frac_env_positive": 0.0,
+   "rule_known_count_throughput": 79.22132740087582,
+   "tag": "J=54 equal"
+  },
+  {
+   "Q": 185,
+   "frames": 20000,
+   "seed": 4000225,
+   "envelope_definition": "observed majorant gap at the selected maximizer",
+   "mean_env": 0.0,
+   "frac_env_positive": 0.0,
+   "rule_known_count_throughput": 77.04732695173516,
+   "tag": "J=54 equal"
+  },
+  {
+   "Q": 170,
+   "frames": 20000,
+   "seed": 4000210,
+   "envelope_definition": "observed majorant gap at the selected maximizer",
+   "mean_env": -2.6645352591003755e-19,
+   "frac_env_positive": 0.0,
+   "rule_known_count_throughput": 74.39171375440276,
+   "tag": "J=54 equal"
+  },
+  {
+   "Q": 199,
+   "frames": 20000,
+   "seed": 4000249,
+   "envelope_definition": "observed majorant gap at the selected maximizer",
+   "mean_env": 0.0,
+   "frac_env_positive": 0.0,
+   "rule_known_count_throughput": 91.26223311071291,
+   "tag": "J=108 equal"
+  },
+  {
+   "Q": 185,
+   "frames": 20000,
+   "seed": 4000235,
+   "envelope_definition": "observed majorant gap at the selected maximizer",
+   "mean_env": 0.0,
+   "frac_env_positive": 0.0,
+   "rule_known_count_throughput": 89.65006990910999,
+   "tag": "J=108 equal"
+  },
+  {
+   "Q": 170,
+   "frames": 20000,
+   "seed": 4000220,
+   "envelope_definition": "observed majorant gap at the selected maximizer",
+   "mean_env": 0.0,
+   "frac_env_positive": 0.0,
+   "rule_known_count_throughput": 87.71894690209469,
+   "tag": "J=108 equal"
+  },
+  {
+   "Q": 199,
+   "frames": 20000,
+   "seed": 4000259,
+   "envelope_definition": "observed majorant gap at the selected maximizer",
+   "mean_env": 0.0,
+   "frac_env_positive": 0.0,
+   "rule_known_count_throughput": 77.93672296260335,
+   "tag": "Zipf s=0.0"
+  },
+  {
+   "Q": 185,
+   "frames": 20000,
+   "seed": 4000245,
+   "envelope_definition": "observed majorant gap at the selected maximizer",
+   "mean_env": 0.0,
+   "frac_env_positive": 0.0,
+   "rule_known_count_throughput": 75.70831839751806,
+   "tag": "Zipf s=0.0"
+  },
+  {
+   "Q": 170,
+   "frames": 20000,
+   "seed": 4000230,
+   "envelope_definition": "observed majorant gap at the selected maximizer",
+   "mean_env": -2.886579864025407e-19,
+   "frac_env_positive": 0.0,
+   "rule_known_count_throughput": 73.0451005164853,
+   "tag": "Zipf s=0.0"
+  },
+  {
+   "Q": 199,
+   "frames": 20000,
+   "seed": 4000269,
+   "envelope_definition": "observed majorant gap at the selected maximizer",
+   "mean_env": -2.859934511434403e-17,
+   "frac_env_positive": 0.0,
+   "rule_known_count_throughput": 77.44280707817256,
+   "tag": "Zipf s=0.5"
+  },
+  {
+   "Q": 185,
+   "frames": 20000,
+   "seed": 4000255,
+   "envelope_definition": "observed majorant gap at the selected maximizer",
+   "mean_env": -3.2152058793144536e-17,
+   "frac_env_positive": 0.0,
+   "rule_known_count_throughput": 75.23367766157814,
+   "tag": "Zipf s=0.5"
+  },
+  {
+   "Q": 170,
+   "frames": 20000,
+   "seed": 4000240,
+   "envelope_definition": "observed majorant gap at the selected maximizer",
+   "mean_env": -3.046451979571429e-17,
+   "frac_env_positive": 0.0,
+   "rule_known_count_throughput": 72.58108956103742,
+   "tag": "Zipf s=0.5"
+  },
+  {
+   "Q": 199,
+   "frames": 20000,
+   "seed": 4000279,
+   "envelope_definition": "observed majorant gap at the selected maximizer",
+   "mean_env": -8.911538174061206e-16,
+   "frac_env_positive": 0.0,
+   "rule_known_count_throughput": 75.3224387859876,
+   "tag": "Zipf s=1.0"
+  },
+  {
+   "Q": 185,
+   "frames": 20000,
+   "seed": 4000265,
+   "envelope_definition": "observed majorant gap at the selected maximizer",
+   "mean_env": -8.547829111194006e-16,
+   "frac_env_positive": 0.0,
+   "rule_known_count_throughput": 73.05555277847981,
+   "tag": "Zipf s=1.0"
+  },
+  {
+   "Q": 170,
+   "frames": 20000,
+   "seed": 4000250,
+   "envelope_definition": "observed majorant gap at the selected maximizer",
+   "mean_env": -8.426814801509863e-16,
+   "frac_env_positive": 0.0,
+   "rule_known_count_throughput": 70.32159878252536,
+   "tag": "Zipf s=1.0"
+  },
+  {
+   "Q": 199,
+   "frames": 20000,
+   "seed": 4000289,
+   "envelope_definition": "observed majorant gap at the selected maximizer",
+   "mean_env": 9.894307595459395e-17,
+   "frac_env_positive": 0.0,
+   "rule_known_count_throughput": 71.17217734080498,
+   "tag": "Zipf s=1.5"
+  },
+  {
+   "Q": 185,
+   "frames": 20000,
+   "seed": 4000275,
+   "envelope_definition": "observed majorant gap at the selected maximizer",
+   "mean_env": 2.5681679005629123e-16,
+   "frac_env_positive": 0.0,
+   "rule_known_count_throughput": 68.80491172922217,
+   "tag": "Zipf s=1.5"
+  },
+  {
+   "Q": 170,
+   "frames": 20000,
+   "seed": 4000260,
+   "envelope_definition": "observed majorant gap at the selected maximizer",
+   "mean_env": 2.707833957060757e-16,
+   "frac_env_positive": 0.0,
+   "rule_known_count_throughput": 65.94761130779288,
+   "tag": "Zipf s=1.5"
+  }
+ ],
+ "dp_gap": [
+  {
+   "Q": 199,
+   "frames": 1000,
+   "seed": 4100020,
+   "envelope_definition": "observed majorant gap at the selected maximizer",
+   "mean_env": 0.6680651583517222,
+   "frac_env_positive": 0.944,
+   "rule_known_count_throughput": 75.98141765050404,
+   "dp_optimum": 76.03004190018342,
+   "gap": 0.048624249679383044,
+   "gap_hw95": 0.005138973652556049,
+   "tag": "J=20 Poisson, total load 300"
+  },
+  {
+   "Q": 199,
+   "frames": 3000,
+   "seed": 4100003,
+   "envelope_definition": "observed majorant gap at the selected maximizer",
+   "mean_env": 0.29579101799005175,
+   "frac_env_positive": 0.08933333333333333,
+   "rule_known_count_throughput": 56.30592648720051,
+   "dp_optimum": 56.44977793487986,
+   "gap": 0.14385144767934366,
+   "gap_hw95": 0.03149290658657084,
+   "tag": "J=3 NB nu=1, total load 108"
+  }
+ ]
+}

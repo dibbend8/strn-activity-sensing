@@ -1,0 +1,65 @@
+{
+ "version": 10,
+ "provenance": {
+  "numerical_revision": 10,
+  "source_sha256": {
+   "isac_ra_sim.py": "0f0ae5143ec8a376218b51e435dd690b4eb116eb67774753f88335f4972accb6",
+   "ceilings.py": "b5250a9dfe854685ee729d66f45204d6a6f7336c0b8179995efc8883212584f2",
+   "design_v9.py": "3ed0e69e35119fb20a40b7f167ec6d987eb45cfdad96cfa8e8ea1f9e3a09f5e0",
+   "v9common.py": "673793fe7f3c7624e4f50efc170295668ee581373222a40fbc0d51d452f621f5",
+   "reproducibility.py": "0c19e0903222c1840c776659946fc5f25eddd02bcf2a22a4a0767bfb828015e5",
+   "report_quantization_v10.py": "c9f35256c6bed18b8f1a9bc542e35ddfb75705a914885d9224b54ac1b1be44d2"
+  },
+  "python": "3.12.7",
+  "numpy": "1.26.4",
+  "scipy": "1.13.1",
+  "posterior_evaluation": "direct finite-support, full RU domain",
+  "prior_tail_tolerance": 1e-12
+ },
+ "results": [
+  {
+   "sid": 1,
+   "cid": 10,
+   "J": 108,
+   "beta": 0.13885714285714285,
+   "test_seed": 1010110,
+   "frames": 20000,
+   "report_format": "IEEE-754 binary32, decoded into float64",
+   "maximum_relative_report_error": 5.9584026087640654e-08,
+   "comparisons": {
+    "util": {
+     "gain": 0.0,
+     "ci95": 0.0,
+     "frames_with_changed_throughput": 0
+    },
+    "bayes": {
+     "gain": 0.0,
+     "ci95": 0.0,
+     "frames_with_changed_throughput": 0
+    }
+   }
+  },
+  {
+   "sid": 9,
+   "cid": 1,
+   "J": 432,
+   "beta": 0.3497142857142857,
+   "test_seed": 1010901,
+   "frames": 20000,
+   "report_format": "IEEE-754 binary32, decoded into float64",
+   "maximum_relative_report_error": 5.960102296452257e-08,
+   "comparisons": {
+    "util": {
+     "gain": 0.0,
+     "ci95": 0.0,
+     "frames_with_changed_throughput": 0
+    },
+    "bayes": {
+     "gain": 0.0,
+     "ci95": 0.0,
+     "frames_with_changed_throughput": 0
+    }
+   }
+  }
+ ]
+}

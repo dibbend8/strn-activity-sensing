@@ -1,0 +1,81 @@
+{
+  "revision": 12,
+  "method": "complete rectangle; exact integer split search; unchanged safeguarded known-count rule",
+  "means": [
+    136,
+    153
+  ],
+  "Q": 210,
+  "count_ranges": [
+    [
+      52,
+      242
+    ],
+    [
+      63,
+      264
+    ]
+  ],
+  "joint_states": 38582,
+  "static_allocation": [
+    99,
+    111
+  ],
+  "retained_mass_float": 0.9999999999999777,
+  "floating_normalization_deficit": 2.2315482794965646e-14,
+  "normalization_note": "The floating deficit includes PMF summation roundoff and is NOT the omitted-prior bound.",
+  "omitted_prior_chernoff_union_upper": 5.581914486459258e-15,
+  "tail_terms": [
+    {
+      "mean": 136,
+      "side": "lower",
+      "inclusive_tail_boundary": 51,
+      "bound_upward_float": 6.447248118693037e-16
+    },
+    {
+      "mean": 136,
+      "side": "upper",
+      "inclusive_tail_boundary": 243,
+      "bound_upward_float": 1.6486930728911261e-15
+    },
+    {
+      "mean": 153,
+      "side": "lower",
+      "inclusive_tail_boundary": 62,
+      "bound_upward_float": 6.335576052959313e-16
+    },
+    {
+      "mean": 153,
+      "side": "upper",
+      "inclusive_tail_boundary": 265,
+      "bound_upward_float": 2.6549389964028963e-15
+    }
+  ],
+  "tail_bound_method": "exp(a-mu)*(mu/a)^a, using exact Fraction exponential bounds of degree 512 and upward-rounded floats",
+  "expectation_omission_upper": 1.172202042156444e-12,
+  "numerical_note": "The omission bound is rigorous for the prior rectangle; general utility/PMF roundoff is not interval-enclosed.",
+  "V_p_analytic": 72.98361728502448,
+  "V_p_retained": 72.98361728502253,
+  "F_PI_retained": 73.06634617208027,
+  "F_PI_star_retained": 74.79756422473596,
+  "Gamma_retained_paired": 0.08272888705770587,
+  "Gamma_star_retained_paired": 1.8139469397135315,
+  "mean_heuristic_shortfall_retained": 1.7312180526558274,
+  "prob_optimum_all_to_one_retained": 0.6327561810770792,
+  "prob_heuristic_all_to_one_retained": 8.39212822241748e-06,
+  "fraction_shortfall_on_optimum_corner_frames": 0.9979545358588447,
+  "optimized_static_allocation": [
+    0,
+    210
+  ],
+  "optimized_static_throughput": 73.83748229285797,
+  "independent_utility_max_difference": 8.526512829121202e-13,
+  "provenance": {
+    "script_sha256": "15b64e1e6dc2130323e6bbeb1d45a2e5952277d9f4e48474371f962d99ebe209",
+    "simulator_sha256": "0f0ae5143ec8a376218b51e435dd690b4eb116eb67774753f88335f4972accb6",
+    "python": "3.12.7",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "elapsed_seconds": 3.5539288200088777
+  }
+}
