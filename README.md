@@ -51,10 +51,10 @@ python3 diagnostics/focused_allocation_ablation.py --output ablation_new.json
 | Paper | Script | Stored result |
 |---|---|---|
 | Table 2, sufficient condition | `table2_bound.py` | printed |
-| Figures 3 and 4 | `src/run_experiments.py`, `src/run_main_v9.py`, `src/run_curves_v9.py`, `src/make_figures_v9.py` | `results/results_v8/results.json`, `results/main_v9.json`, `results/curves_v9.json` |
+| Figures 3 and 4 | `src/run_experiments.py`, `src/run_main_v9.py`, `src/run_curves_v9.py`, `src/make_figures_v9.py`, `src/make_manuscript_floats.py` | `results/results_v8/results.json`, `results/main_v9.json`, `results/curves_v9.json`, `generated/manuscript_floats.tex` |
 | Tables 4, 6 and 7 | `src/run_main_v9.py`, `src/run_extra_ci_v9.py`, `src/make_manuscript_floats.py` | `results/main_v9.json`, `results/extra_ci_v9.json`, `generated/manuscript_floats.tex` |
 | Table 5 and the counts over 98 configurations | `summarize_cases.py` | `results/simulation_cases.csv` |
-| Table 8 and unequal SNR | `src/run_supp_v9.py` | `results/supp_v9.json` |
+| Table 8 and unequal SNR | `src/run_supp_v9.py`, `src/make_manuscript_floats.py` | `results/supp_v9.json`, `generated/manuscript_floats.tex` |
 | Section 5.1, slot-by-slot validation | `event_check_v12.py` | `results/events_v12.json` |
 | Section 5.4, sensing chosen by count accuracy | `probe_sizing/compare.py` | `probe_sizing/comparison.txt` |
 | Section 5.5, single-count allocation rules | `diagnostics/focused_allocation_ablation.py` | `results/focused_allocation_ablation.json` |
@@ -62,6 +62,8 @@ python3 diagnostics/focused_allocation_ablation.py --output ablation_new.json
 | Section 5.10, comparison with the exact optimum | `src/allocator_validation.py`, `overload_check_v12.py` | `results/allocator_validation.json`, `results/overload_v12.json` |
 | Section 5.10, 32-bit reports | `src/report_quantization_v10.py` | `results/report_quantization_v10.json` |
 | Section 5.10, computation time on an Apple M1 | `diagnostics/focused_allocation_ablation.py` | `results/allocation_timing_apple_m1.json` |
+
+Figures 3 and 4 and Tables 4, 6, 7 and 8 appear in `generated/manuscript_floats.tex` with the labels and captions of the paper. The file `generated/figures_v9.tex` holds the working versions from which they are built, and some of its labels differ. For example, "Demand-limited" there is the scheme adapted from Zhao et al.
 
 The core model is in `src/isac_ra_sim.py`, and the choice of sensing duration is in `src/design_v9.py`. Suffixes such as `v8`, `v9` and `v12` mark the stage at which an experiment was added. They are kept because the stored results record a hash of each source file.
 
