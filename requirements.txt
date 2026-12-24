@@ -1,4 +1,4 @@
-# The stored results used numpy 1.26.4, scipy 1.13.1 and numba 0.60.0 with Python 3.12.7.
+# The main simulation results used numpy 1.26.4, scipy 1.13.1 and numba 0.60.0 with Python 3.12.7.
 numpy>=1.26
 scipy>=1.13
 numba>=0.60

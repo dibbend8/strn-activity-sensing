@@ -15,7 +15,9 @@ python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-The stored results were produced with Python 3.12.7, NumPy 1.26.4, SciPy 1.13.1 and Numba 0.60.0 on Linux. Seeds are fixed, but other library versions can change results in the last digits.
+The main simulation results were produced with Python 3.12.7, NumPy 1.26.4, SciPy 1.13.1 and Numba 0.60.0 on Linux. The computation times in `results/allocation_timing_apple_m1.json` were measured on an Apple M1 with Python 3.13.14, NumPy 2.5.3, SciPy 1.18.1 and Numba 0.68.0. Most files in `results/` record the versions used. Seeds are fixed, but other library versions can change results in the last digits.
+
+Numba compiles the slowest functions to machine code. If it is not installed, the simulator runs the same functions in ordinary Python, which takes longer.
 
 ## Quick checks
 
